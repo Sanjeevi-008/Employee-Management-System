@@ -14,7 +14,7 @@ public class DBConnection {
 
     //REPLACE THE "YOUR PASS" WITH YOUR ACTUAL PASSWORD OF YOUR DATABASE.
 
-    private static final String PASSWORD = "sanjeevi@2008";
+    private static final String PASSWORD = "your password";
 
     public static Connection getConnection() {
 
